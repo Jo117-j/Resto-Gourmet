@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font: 'Playfair',sans-serif;
+    font-style: italic;
+}
+body{
+    background-color: #f0f0f0;
+}
+
+
+nav{
+    background-color: #1569C7;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;    
+}
+nav img{
+    width:100px;
+    height: auto;
+    border-radius: 45%;
+}
+nav a{
+   text-decoration: none;
+   font-weight: lighter;
+   color:  #ffff;
+}
+
+nav ul{
+    list-style-type: none;
+    display: flex;
+    font-size: 20px;
+    gap: 1rem;
+    align-items: center;
+    padding: 20px;
+    
+}
+#hero_section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+#hero_title{
+    font-size: 50px;
+    text-align: center;
+    padding: 55px;
+}
+
+.btn{
+    background-color: #1569C7;
+    text-decoration: none;
+    color: #f4f4f4;
+    padding: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 25px;
+ 
+}
+#title_menu{
+    padding: 30px;
+    text-align: center;
+}
+#menu_section{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+}
+.dish_menu{
+    width: 450px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: #89a8cb;
+    color: #f4f4f4;
+    padding: 10px;
+    transition: 0.5s ease-in-out;
+}
+.dish_menu:hover{
+    transform: scale(1.05);
+}
+.dish_menu img{
+    width: 100%;
+    height: 100%;
+}
+.describe{
+    width: 100%;
+    height: 100px;
+    font-size: large;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#about_section{
+    display: flex;
+    width: 100%;
+    padding: 50px;
+}
+#about_chef{
+    width: 100%;
+    text-align: center;
+    margin: 2.5rem;
+    font-size: 20px;
+    
+
+}
+#chef{
+    width: 250px;
+}
+#chef img{
+    width: 100%;
+    border-radius: 20px;
+    
+}
+#contact_section{
+    margin-bottom: 25px;
+    margin-left: 10rem;
+}
+form{
+    background-color: #ffff;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    
+}
+#contact_section h1{
+    font-size: 30px;   
+}
+
+input,textarea{
+    display: flex;
+    flex-direction: column;
+    margin-top: 1 rem;
+    width: 300px;
+    height: 35px;
+    border-radius: 50px;
+    
+}
+form a{
+    margin-bottom: 10px;
+}
+#contact_section a{
+    text-decoration: none;
+    background-color: #2b6ab2;
+    color: #f0f0f0;
+
+    padding: 10px;
+   text-align: center;
+}
+
+footer{
+    background-color: #477397;
+    padding: 25px;
+    color: #f4f4f4;
+    text-align: center;
+    font-size: 20px;
+}
